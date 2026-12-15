@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crow5623.github.io/sitemap.xml

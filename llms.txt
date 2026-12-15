@@ -1,0 +1,40 @@
+# L, websites for small businesses
+
+> Freelance web developer based in Belgrade, Serbia. Builds fast, phone-first websites for small businesses that don't have a website yet: dental clinics, beauty salons, hotels and apartments, renovation crews, cafés, car services, fitness studios, lawyers, tutors, vet clinics. Works in English, Serbian and Russian, with clients in Belgrade, Moscow, Saint Petersburg and remotely.
+
+## What a client gets
+- Built for phones first: Most of your customers will open the site on a phone, so that's where I start.
+- Loads quickly: A light site with no heavy extras. It opens fast even on mobile data.
+- Call, write, find you: “Call”, “Telegram” and “Directions” buttons, so nobody has to look for your number.
+- Google, Yandex and AI: SEO for your city and services, plus structured data, so ChatGPT and other assistants understand who you are and can recommend you.
+- Texts written for you: I ask a few questions and write the texts myself. You only check them.
+- Several languages: English, Serbian and Russian, if your customers speak different languages.
+
+## How it works
+1. A short call: 15 minutes on Telegram or by phone: what you do, who your customers are, what matters to you.
+2. A draft to look at: You see the site before it goes live. We change it until you're happy with it.
+3. Launch and edits: I connect the domain and launch. Later, if prices or photos change, you message me and I update them.
+
+## Facts
+- Up to 3 weeks from the first idea to a live site, including the client's edits.
+- About 15 minutes of the client's time to get started; texts, design and launch are done for them.
+- Fixed price agreed after a short call; it does not change during the work.
+- Domain and hosting are registered in the client's name, so the site belongs to the client.
+
+## FAQ
+- How much does a website cost? It depends on the size: a one-page site and a site with several sections cost differently. After a short call I give you a fixed price, and it doesn't change along the way.
+- Are there any costs after launch? Just a small one. The domain and hosting are registered in your name, so the site belongs to you, not to me. Their providers charge a modest yearly fee, which you pay to them directly. I'll tell you the exact amount before we start and set everything up for you.
+- When will people find me on Google and in AI answers? By your business name, usually within a few weeks. For searches like “dentist in Vračar” it takes months, because search engines and AI build trust in a site gradually. That's why it pays to start now. I set everything up correctly from day one, and the site keeps growing on its own.
+- Will I have to deal with technical things? No. I register the domain, set up the hosting and handle every setting for you. If you're curious, I'll explain it in plain words.
+- How long does it take? The whole path, from the first call to a live site with all your edits, takes up to 3 weeks. A simple one-page site is often ready sooner. I tell you the date before we start.
+- I don't have photos or texts. Is that a problem? No. I write the texts from your answers. Photos can come from your social media, your phone or free stock photo sites.
+- What if I need to change something later? Message me. Changing prices, hours or photos takes little time, and you don't need to find a new developer.
+
+## Contact
+- Telegram: https://t.me/crow5623
+- WhatsApp: +381 62 937 6977 (https://wa.me/381629376977)
+
+## Pages
+- [English](https://crow5623.github.io/)
+- [Srpski (latinica)](https://crow5623.github.io/sr/)
+- [Русский](https://crow5623.github.io/ru/)
